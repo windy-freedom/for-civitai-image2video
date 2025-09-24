@@ -1,0 +1,6 @@
+__pycache__/
+generated_gemini_image.png
+output_image_prompts/
+output_images/
+output_videos/
+config_private.py
